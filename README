@@ -1,0 +1,16 @@
+Introduction:
+
+Here we are creating an App in Python for saving your Time at Work. This App is functioning like a Timesheet.
+
+You can put your Working Times in it manually or you click on a button "Start Work" and at the End you click on "End Work". 
+
+Manuell button: 
+The manuell button will let you insert some parameters like: "Star", "End:", "Pause:". 
+With this paramters it will automatically set your "Daily worked Hours:"
+
+Dashboard:
+beside that you can See an Dashboard with your:
+Monthly worked Hours /Weekly worked Hours
+
+Export:
+in the Dashboard you have the ability to export your Monthly/Weekly/Daily Working Times in PDF or XLSX. for Sharing or whatever.
